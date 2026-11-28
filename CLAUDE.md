@@ -126,3 +126,4 @@ HTTP_PROXY=$MWM_PROXY HTTPS_PROXY=$MWM_PROXY \
 9. PLAN-001 오픈소스 준비 (0000.0011.0000, 2026-09-30) — `ssl_verify`, Kafka 제거, `OrderCaller` 허용 목록, `LogSafe`/`SafeLogFormatter`,
    CI(`.github/workflows/`), SpotBugs 기준선 `config/spotbugs-exclude.xml`, gitleaks 기준선 `.gitleaksignore`, SBOM `sbom/generate.sh`.
    `mvn -B verify` 는 JaCoCo 커버리지 기준(`minimum`)을 확인한다 — 올리기만 하고 내리지 않는다
+10. `get_server_stat`(`JmxStatFunc`) uptime 조회 확장 (0000.0011.0001) — `additional_params` 에 `{"targets":[{"SERVER":"host:port"},...]}` 전달 시 `RUNNING` 서버의 `JVMStats.getUpTime().getCount()` 를 `"uptime"` 으로 함께 반환
